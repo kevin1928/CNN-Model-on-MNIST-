@@ -14,7 +14,7 @@ from sklearn.metrics import classification_report, confusion_matrix
 import warnings
 warnings.filterwarnings('ignore')
 
-# Try TensorFlow, fall back to scikit-learn
+# Try TensorFlow, fall back to scikit-
 if USE_TENSORFLOW:
     try:
         from tensorflow import keras
